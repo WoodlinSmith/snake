@@ -1,9 +1,11 @@
 [gd_scene format=3 uid="uid://cb2ulnaj8c7hg"]
 
+[ext_resource type="Script" uid="uid://4axqc4s3yb00" path="res://Level/Scripts/base_scene.gd" id="1_m0jcu"]
 [ext_resource type="Script" uid="uid://c2t4elp20tgo8" path="res://Level/Scripts/game_board_grid.gd" id="1_tjvd8"]
-[ext_resource type="Script" uid="uid://cyxvypwd6soim" path="res://UI/Script/game_over_panel.gd" id="2_wo323"]
+[ext_resource type="Script" uid="uid://cyxvypwd6soim" path="res://UI/Scripts/game_over_panel.gd" id="2_wo323"]
 
 [node name="BaseScene" type="Node2D" unique_id=359248523]
+script = ExtResource("1_m0jcu")
 
 [node name="Camera" type="Camera2D" parent="." unique_id=982809810]
 position = Vector2(868, 578)

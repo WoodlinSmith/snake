@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://dr6n8155hs3sa"]
+
+[ext_resource type="Script" uid="uid://cd8y3ca3knn2x" path="res://UI/Scripts/pause_menu.gd" id="1_1do6l"]
+
+[node name="PauseMenu" type="Control" unique_id=1194877801]
+process_mode = 3
+process_priority = 1
+z_index = 11
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_1do6l")
+
+[node name="ButtonList" type="HBoxContainer" parent="." unique_id=962414849]
+layout_mode = 0
+offset_right = 727.0
+offset_bottom = 99.0
+
+[node name="ContButton" type="Button" parent="ButtonList" unique_id=933417391]
+layout_mode = 2
+text = "Continue"
+
+[node name="Panel" type="Panel" parent="ButtonList" unique_id=476059598]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+
+[node name="QuitButton" type="Button" parent="ButtonList" unique_id=1517599855]
+layout_mode = 2
+text = "Quit Game"
+
+[connection signal="pressed" from="ButtonList/ContButton" to="." method="_on_cont_button_pressed"]
+[connection signal="pressed" from="ButtonList/QuitButton" to="." method="_on_quit_button_pressed"]
